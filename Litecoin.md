@@ -1,5 +1,3 @@
-Here you can see many informations about litecoin.
+Here you can see many informations about litecoin. Then, click in the itens in this list for learn about how earn litecoins.
 
-Click in the itens in this list for learn about how earn litecoins.
-
-* LTC Mania
+* [LTC Mania](https://github.com/CoinDriveBrazil/CoinDrive/wiki/LTC-Mania)
