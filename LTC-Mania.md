@@ -1,4 +1,5 @@
 Pensando em ganhar mais Litecoins? Se sua resposta for sim, você veio ao lugar certo! O LTC Mania lhe permite ganhar facilmente Litecoins, basta você rodar a roleta, e ir acumulando litecoins.
+
 ![LTC Mania](https://4.bp.blogspot.com/-Nj3VftBKRNM/WuEHqZfz49I/AAAAAAAAEZs/9wWuq7yaSWst2_ejBTPs6M98qz7zCUZugCLcBGAs/s400/LTCMania0.png)
 
 
