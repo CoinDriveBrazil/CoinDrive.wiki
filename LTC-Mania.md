@@ -24,7 +24,7 @@
 
 **![LTC Mania](https://1.bp.blogspot.com/-nyyOdKzeCxw/WuEJernafvI/AAAAAAAAEaM/bP8_T5fJxbAC0srGIBGfWkRL7Hf3wrKCgCLcBGAs/s400/LTCMania4.png)**
 
-**Para sacar seus litecoins você precisa apenas fazer 1 Litecoin. Note que aqui você não perde nunca, você apenas precisa girar os spins e ir acumulando spins para girar a roleta. Aproveite para se cadastrar no site [LTC Mania(http://ltcmania.com/?i=34821)!**
+**Para sacar seus litecoins você precisa apenas fazer 1 Litecoin. Note que aqui você não perde nunca, você apenas precisa girar os spins e ir acumulando spins para girar a roleta. Aproveite para se cadastrar no site [LTC Mania](http://ltcmania.com/?i=34821)
 
 **![LTC Mania](https://4.bp.blogspot.com/-Nr2iC_UF5g4/WuJcn_CBHDI/AAAAAAAAEas/hWw1DrjXYXMZf31FFNfcv4Rz-3nRBMWsgCLcBGAs/s400/ltcMania6.png)**
 
